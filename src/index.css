@@ -1,0 +1,51 @@
+
+@import "tailwindcss";
+
+/* Global Reset */
+* {
+
+  box-sizing: border-box;
+}
+
+/* Smooth Scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Body Styling */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #fff9e9;
+  color: #071316;
+  overflow-x: hidden;
+}
+
+/* Image Defaults */
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* Link Defaults */
+a {
+  text-decoration: none;
+}
+
+/* Button Defaults */
+button {
+  cursor: pointer;
+  font: inherit;
+}
+
+/* Form Elements */
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+/* Selection Color */
+::selection {
+  background-color: #c7e600;
+  color: #071316;
+}
